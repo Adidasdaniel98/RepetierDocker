@@ -20,7 +20,7 @@ Update firmware from printer</Overview>
   <Category>HomeAutomation: Tools: MediaServer:Other Network:Web</Category>
   <WebUI>http://[IP:3344]</WebUI>
   <TemplateURL/>
-  <Icon>https://brands.home-assistant.io/_/repetier/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Adidasdaniel98/RepetierDocker/main/images/repetier-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
